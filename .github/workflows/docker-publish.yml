@@ -28,4 +28,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: mubeena08/student-management:latest
+          tags: mubeena08/student_management_system:latest
